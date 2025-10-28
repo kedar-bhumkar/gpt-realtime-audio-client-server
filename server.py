@@ -103,6 +103,7 @@ async def handle_client(client_ws: websockets.WebSocketServerProtocol) -> None:
                             {
                                 "type": "session.update",
                                 "session": {
+                                  
                                     "instructions": (
                                         "You are a transcription assistant. Convert the user’s incoming audio into an accurate English transcript.\n\n"
                                         "- If the speech is already in English: transcribe verbatim with natural casing and punctuation.\n"
@@ -143,6 +144,7 @@ async def handle_client(client_ws: websockets.WebSocketServerProtocol) -> None:
                             {
                                 "type": "response.create",
                                 "response": {
+                                
                                     "modalities": ["text"],
                                     "instructions": (
                                         "You are a transcription assistant. Convert the user’s incoming audio into an accurate English transcript.\n\n"
